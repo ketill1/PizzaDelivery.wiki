@@ -1,0 +1,7 @@
+- Setup personalized work environment
+- Fix communication lines(Discord/vscode)
+- Lös .gitignore (.env och secrets ska inte vara med)
+- Get husarnet code to run in this project
+- Run ros remotely in terminal
+   - Get source and stuff when exec into docker-compose
+   - Make docker compose give stdin/stdout to bash session
